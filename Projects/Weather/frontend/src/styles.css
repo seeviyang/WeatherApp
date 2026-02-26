@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 16px; }
+.container { max-width: 900px; margin: 0 auto; }
+header { display:flex; justify-content:space-between; align-items:center; }
+.card { border: 1px solid #ddd; padding: 12px; border-radius: 6px; margin-top: 12px; }
+button { padding: 8px 12px; }
