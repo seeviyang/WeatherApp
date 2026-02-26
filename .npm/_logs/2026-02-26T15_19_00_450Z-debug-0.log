@@ -1,0 +1,20 @@
+0 verbose cli /Users/viyangchaudhari/.nvm/versions/node/v24.14.0/bin/node /Users/viyangchaudhari/.nvm/versions/node/v24.14.0/bin/npm
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:/Users/viyangchaudhari/.nvm/versions/node/v24.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/viyangchaudhari/Projects/Weather/frontend/.npmrc
+5 silly config load:file:/Users/viyangchaudhari/.npmrc
+6 silly config load:file:/Users/viyangchaudhari/.nvm/versions/node/v24.14.0/etc/npmrc
+7 verbose title npm cache clean
+8 verbose argv "cache" "clean" "--force"
+9 verbose logfile logs-max:10 dir:/Users/viyangchaudhari/.npm/_logs/2026-02-26T15_19_00_450Z-
+10 verbose logfile /Users/viyangchaudhari/.npm/_logs/2026-02-26T15_19_00_450Z-debug-0.log
+11 warn using --force Recommended protections disabled.
+12 silly logfile start cleaning logs, removing 1 files
+13 silly logfile done cleaning log files
+14 verbose cwd /Users/viyangchaudhari/Projects/Weather/frontend
+15 verbose os Darwin 24.5.0
+16 verbose node v24.14.0
+17 verbose npm  v11.9.0
+18 verbose exit 0
+19 info ok

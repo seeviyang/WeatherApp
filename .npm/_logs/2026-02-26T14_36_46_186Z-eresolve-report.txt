@@ -1,0 +1,144 @@
+'Log files:
+/Users/viyangchaudhari/.npm/_logs/2026-02-26T14_36_46_186Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: @angular/core@21.2.0
+Found: zone.js@0.13.3
+node_modules/zone.js
+  zone.js@"^0.13.0" from the root project
+
+Could not resolve dependency:
+peerOptional zone.js@"~0.15.0 || ~0.16.0" from @angular/core@21.2.0
+node_modules/@angular/core
+  @angular/core@"^21.2.0" from the root project
+  peer @angular/core@"21.2.0" from @angular/animations@21.2.0
+  node_modules/@angular/animations
+    @angular/animations@"^21.2.0" from the root project
+    peerOptional @angular/animations@"21.2.0" from @angular/platform-browser@21.2.0
+    node_modules/@angular/platform-browser
+      @angular/platform-browser@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/forms@21.2.0
+      node_modules/@angular/forms
+        @angular/forms@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+      node_modules/@angular/platform-browser-dynamic
+        @angular/platform-browser-dynamic@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/router@21.2.0
+      node_modules/@angular/router
+        @angular/router@"^21.2.0" from the root project
+  peer @angular/core@"21.2.0" from @angular/common@21.2.0
+  node_modules/@angular/common
+    @angular/common@"^21.2.0" from the root project
+    peer @angular/common@"21.2.0" from @angular/forms@21.2.0
+    node_modules/@angular/forms
+      @angular/forms@"^21.2.0" from the root project
+    peer @angular/common@"21.2.0" from @angular/platform-browser@21.2.0
+    node_modules/@angular/platform-browser
+      @angular/platform-browser@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/forms@21.2.0
+      node_modules/@angular/forms
+        @angular/forms@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+      node_modules/@angular/platform-browser-dynamic
+        @angular/platform-browser-dynamic@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/router@21.2.0
+      node_modules/@angular/router
+        @angular/router@"^21.2.0" from the root project
+    peer @angular/common@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+    node_modules/@angular/platform-browser-dynamic
+      @angular/platform-browser-dynamic@"^21.2.0" from the root project
+    peer @angular/common@"21.2.0" from @angular/router@21.2.0
+    node_modules/@angular/router
+      @angular/router@"^21.2.0" from the root project
+  peer @angular/core@"21.2.0" from @angular/forms@21.2.0
+  node_modules/@angular/forms
+    @angular/forms@"^21.2.0" from the root project
+  peer @angular/core@"21.2.0" from @angular/platform-browser@21.2.0
+  node_modules/@angular/platform-browser
+    @angular/platform-browser@"^21.2.0" from the root project
+    peer @angular/platform-browser@"21.2.0" from @angular/forms@21.2.0
+    node_modules/@angular/forms
+      @angular/forms@"^21.2.0" from the root project
+    peer @angular/platform-browser@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+    node_modules/@angular/platform-browser-dynamic
+      @angular/platform-browser-dynamic@"^21.2.0" from the root project
+    peer @angular/platform-browser@"21.2.0" from @angular/router@21.2.0
+    node_modules/@angular/router
+      @angular/router@"^21.2.0" from the root project
+  peer @angular/core@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+  node_modules/@angular/platform-browser-dynamic
+    @angular/platform-browser-dynamic@"^21.2.0" from the root project
+  peer @angular/core@"21.2.0" from @angular/router@21.2.0
+  node_modules/@angular/router
+    @angular/router@"^21.2.0" from the root project
+
+Conflicting peer dependency: zone.js@0.16.1
+node_modules/zone.js
+  peerOptional zone.js@"~0.15.0 || ~0.16.0" from @angular/core@21.2.0
+  node_modules/@angular/core
+    @angular/core@"^21.2.0" from the root project
+    peer @angular/core@"21.2.0" from @angular/animations@21.2.0
+    node_modules/@angular/animations
+      @angular/animations@"^21.2.0" from the root project
+      peerOptional @angular/animations@"21.2.0" from @angular/platform-browser@21.2.0
+      node_modules/@angular/platform-browser
+        @angular/platform-browser@"^21.2.0" from the root project
+        peer @angular/platform-browser@"21.2.0" from @angular/forms@21.2.0
+        node_modules/@angular/forms
+          @angular/forms@"^21.2.0" from the root project
+        peer @angular/platform-browser@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+        node_modules/@angular/platform-browser-dynamic
+          @angular/platform-browser-dynamic@"^21.2.0" from the root project
+        peer @angular/platform-browser@"21.2.0" from @angular/router@21.2.0
+        node_modules/@angular/router
+          @angular/router@"^21.2.0" from the root project
+    peer @angular/core@"21.2.0" from @angular/common@21.2.0
+    node_modules/@angular/common
+      @angular/common@"^21.2.0" from the root project
+      peer @angular/common@"21.2.0" from @angular/forms@21.2.0
+      node_modules/@angular/forms
+        @angular/forms@"^21.2.0" from the root project
+      peer @angular/common@"21.2.0" from @angular/platform-browser@21.2.0
+      node_modules/@angular/platform-browser
+        @angular/platform-browser@"^21.2.0" from the root project
+        peer @angular/platform-browser@"21.2.0" from @angular/forms@21.2.0
+        node_modules/@angular/forms
+          @angular/forms@"^21.2.0" from the root project
+        peer @angular/platform-browser@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+        node_modules/@angular/platform-browser-dynamic
+          @angular/platform-browser-dynamic@"^21.2.0" from the root project
+        peer @angular/platform-browser@"21.2.0" from @angular/router@21.2.0
+        node_modules/@angular/router
+          @angular/router@"^21.2.0" from the root project
+      peer @angular/common@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+      node_modules/@angular/platform-browser-dynamic
+        @angular/platform-browser-dynamic@"^21.2.0" from the root project
+      peer @angular/common@"21.2.0" from @angular/router@21.2.0
+      node_modules/@angular/router
+        @angular/router@"^21.2.0" from the root project
+    peer @angular/core@"21.2.0" from @angular/forms@21.2.0
+    node_modules/@angular/forms
+      @angular/forms@"^21.2.0" from the root project
+    peer @angular/core@"21.2.0" from @angular/platform-browser@21.2.0
+    node_modules/@angular/platform-browser
+      @angular/platform-browser@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/forms@21.2.0
+      node_modules/@angular/forms
+        @angular/forms@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+      node_modules/@angular/platform-browser-dynamic
+        @angular/platform-browser-dynamic@"^21.2.0" from the root project
+      peer @angular/platform-browser@"21.2.0" from @angular/router@21.2.0
+      node_modules/@angular/router
+        @angular/router@"^21.2.0" from the root project
+    peer @angular/core@"21.2.0" from @angular/platform-browser-dynamic@21.2.0
+    node_modules/@angular/platform-browser-dynamic
+      @angular/platform-browser-dynamic@"^21.2.0" from the root project
+    peer @angular/core@"21.2.0" from @angular/router@21.2.0
+    node_modules/@angular/router
+      @angular/router@"^21.2.0" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.
